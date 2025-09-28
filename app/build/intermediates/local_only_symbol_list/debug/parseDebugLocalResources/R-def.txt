@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+string api_key
+string app_name
+string message
+string send
+style Theme.OpenAIComposeChat

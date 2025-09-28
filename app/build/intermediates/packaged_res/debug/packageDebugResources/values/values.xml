@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="api_key">OpenAI API Key</string>
+    <string name="app_name">OpenAI Compose Chat K2</string>
+    <string name="message">Message</string>
+    <string name="send">Send</string>
+    <style name="Theme.OpenAIComposeChat" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>

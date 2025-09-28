@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">OpenAI Compose Chat K2</string>
+    <string name="send">Send</string>
+    <string name="api_key">OpenAI API Key</string>
+    <string name="message">Message</string>
+</resources>
